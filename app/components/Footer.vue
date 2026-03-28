@@ -7,7 +7,7 @@
         
         <div class="md:col-span-1 space-y-6">
           <h3 class="text-2xl font-black uppercase italic tracking-tighter text-white">
-            The <span class="text-amber-500">Barber</span> Shop
+            <span class="text-amber-500">Mato</span> Shop
           </h3>
           <p class="text-neutral-500 text-sm leading-relaxed max-w-xs">
             Redefiniendo el arte de la barbería con tecnología SaaS. Calidad, precisión y estilo en cada detalle.
@@ -66,7 +66,7 @@
 
       <div class="pt-10 border-t border-neutral-900 flex flex-col md:flex-row justify-between items-center gap-6">
         <p class="text-[10px] text-neutral-600 uppercase tracking-widest">
-          &copy; 2026 Crafted by <span class="text-neutral-400">BarberSaaS Expert</span>
+          &copy; 2026 Crafted by <span class="text-neutral-400">Cloud S. A.</span>
         </p>
         <div class="flex gap-8 text-[10px] text-neutral-600 uppercase tracking-widest">
           <a href="#" class="hover:text-white transition-colors">Privacidad</a>

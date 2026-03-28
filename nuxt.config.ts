@@ -3,7 +3,13 @@ export default defineNuxtConfig({
   compatibilityDate: "2025-07-15",
   modules: ["@nuxtjs/supabase", "@nuxtjs/tailwindcss"],
   supabase: {
-    redirect: false, // Permitimos acceso a la Landing Page sin login
+    redirect: true,
+    redirectOptions: {
+      login: '/login',
+      callback: '/confirm',
+      include: ['/admin(/*)?', '/client(/*)?', '/confirm' ],
+      exclude: ['/login', '/shapa', '/']
+    }
   },
   devtools: { enabled: true },
 });

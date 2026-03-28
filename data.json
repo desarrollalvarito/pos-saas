@@ -1,0 +1,14 @@
+[
+    {
+        "usuario": "prueba@gmail.com",
+        "contrasena": "87654321"
+    },
+    {
+        "usuario": "admin@teramotors.com",
+        "contrasena": "87654321"
+    },
+    {
+        "usuario": "desarrollalvarito@hotmail.com",
+        "contrasena": "87654321"
+    }
+]
